@@ -277,7 +277,10 @@ if submitted:
 
         source_url = row.get("url", None)
         if pd.notna(source_url) and str(source_url).startswith(("http://", "https://")):
-            st.link_button("↗ Open source document", str(source_url), key=f"source_{rank}_{idx}")
+            st.link_button(
+    "↗ Open source document",
+    str(source_url)
+)
 
     st.caption("Scores rank passages; they are not probabilities, guarantees of relevance or measures of legal validity.")
 else:
