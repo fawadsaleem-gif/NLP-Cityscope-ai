@@ -1,0 +1,28 @@
+{
+  "stage": "M10_urban_intelligence_semantic_search",
+  "corpus_path": "D:\\02_LEARNING\\03_Courses\\04_Hope AI & Data Science Course\\00_Sessions\\Week13_1- NLP + Deep Learning\\CITYSCOPE_AI\\01_Data\\processed\\urban_planning_paragraphs.csv",
+  "corpus_rows_indexed": 4010,
+  "text_column": "paragraph_text",
+  "document_column": "source_id",
+  "page_column": "page_number",
+  "tfidf_shape": [
+    4010,
+    40155
+  ],
+  "tfidf_build_seconds": 1.3564198999665678,
+  "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "semantic_embedding_shape": [
+    4010,
+    384
+  ],
+  "semantic_build_seconds": 6.860235200030729,
+  "label_provenance_note": "M05 labels are weakly supervised and not individually human-verified; labels are optional metadata only.",
+  "legal_currentness_note": "Retrieval does not verify current legal validity, amendments or applicability.",
+  "outputs": [
+    "m10_index_metadata.csv",
+    "m10_tfidf_vectorizer.joblib",
+    "m10_tfidf_matrix.npz",
+    "m10_sentence_embeddings.npy (if semantic model ran)",
+    "m10_run_manifest.json"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "project": "CITYSCOPE AI",
+  "milestone": "M11 final deployment package",
+  "app": "Streamlit",
+  "python_recommended": "3.11",
+  "corpus_paragraphs": 4010,
+  "tfidf_shape": [
+    4010,
+    40155
+  ],
+  "embedding_shape": [
+    4010,
+    384
+  ],
+  "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "deployment_targets": [
+    "GitHub",
+    "Render",
+    "Hugging Face Spaces"
+  ],
+  "note": "Retrieval prototype; similarity scores are not probabilities."
+}
